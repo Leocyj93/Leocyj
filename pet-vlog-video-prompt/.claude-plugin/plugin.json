@@ -1,0 +1,1 @@
+{"name": "pet-vlog-video-prompt", "description": "把萌宠自拍 vlog 剧情写成能直接粘贴进 LibTV 视频节点的提示词（Seedance 2.5 / 2.5 Flash、MAGI-2 等），默认角色是芒果和奶盖。用户想把芒果和奶盖（或其他萌宠）的剧情、点子、分镜写成视频提示词，改写、优化、对比已有提示词，或者在 LibTV 里填提示词、生成视频时用它。用户只说“写个提示词”“扩写成视频”“按创意一生成”也用它；用户说“按 Ksr桑的方法”“STYLE LOCK 那套”“空间与站位声明”“调度转提示词”也是它（Seedance 架构在 references/ksr-structure.md）。"}
